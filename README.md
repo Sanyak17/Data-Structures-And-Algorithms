@@ -39,6 +39,7 @@ These are my LeetCode solutions, auto-pushed daily as I solve problems.
 | [0766-toeplitz-matrix](https://github.com/Sanyak17/Data-Structures-And-Algorithms/tree/master/0766-toeplitz-matrix) |
 | [0812-largest-triangle-area](https://github.com/Sanyak17/Data-Structures-And-Algorithms/tree/master/0812-largest-triangle-area) |
 | [1002-find-common-characters](https://github.com/Sanyak17/Data-Structures-And-Algorithms/tree/master/1002-find-common-characters) |
+| [1232-check-if-it-is-a-straight-line](https://github.com/Sanyak17/Data-Structures-And-Algorithms/tree/master/1232-check-if-it-is-a-straight-line) |
 | [1235-maximum-profit-in-job-scheduling](https://github.com/Sanyak17/Data-Structures-And-Algorithms/tree/master/1235-maximum-profit-in-job-scheduling) |
 | [1252-cells-with-odd-values-in-a-matrix](https://github.com/Sanyak17/Data-Structures-And-Algorithms/tree/master/1252-cells-with-odd-values-in-a-matrix) |
 | [1254-number-of-closed-islands](https://github.com/Sanyak17/Data-Structures-And-Algorithms/tree/master/1254-number-of-closed-islands) |
@@ -208,6 +209,7 @@ These are my LeetCode solutions, auto-pushed daily as I solve problems.
 | [1025-divisor-game](https://github.com/Sanyak17/Data-Structures-And-Algorithms/tree/master/1025-divisor-game) |
 | [1137-n-th-tribonacci-number](https://github.com/Sanyak17/Data-Structures-And-Algorithms/tree/master/1137-n-th-tribonacci-number) |
 | [1201-ugly-number-iii](https://github.com/Sanyak17/Data-Structures-And-Algorithms/tree/master/1201-ugly-number-iii) |
+| [1232-check-if-it-is-a-straight-line](https://github.com/Sanyak17/Data-Structures-And-Algorithms/tree/master/1232-check-if-it-is-a-straight-line) |
 | [1252-cells-with-odd-values-in-a-matrix](https://github.com/Sanyak17/Data-Structures-And-Algorithms/tree/master/1252-cells-with-odd-values-in-a-matrix) |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/Sanyak17/Data-Structures-And-Algorithms/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
 | [3345-smallest-divisible-digit-product-i](https://github.com/Sanyak17/Data-Structures-And-Algorithms/tree/master/3345-smallest-divisible-digit-product-i) |
@@ -380,6 +382,7 @@ These are my LeetCode solutions, auto-pushed daily as I solve problems.
 |  |
 | ------- |
 | [0812-largest-triangle-area](https://github.com/Sanyak17/Data-Structures-And-Algorithms/tree/master/0812-largest-triangle-area) |
+| [1232-check-if-it-is-a-straight-line](https://github.com/Sanyak17/Data-Structures-And-Algorithms/tree/master/1232-check-if-it-is-a-straight-line) |
 ## Polygons
 |  |
 | ------- |
