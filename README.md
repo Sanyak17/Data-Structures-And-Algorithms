@@ -39,6 +39,7 @@ These are my LeetCode solutions, auto-pushed daily as I solve problems.
 | [0766-toeplitz-matrix](https://github.com/Sanyak17/Data-Structures-And-Algorithms/tree/master/0766-toeplitz-matrix) |
 | [0812-largest-triangle-area](https://github.com/Sanyak17/Data-Structures-And-Algorithms/tree/master/0812-largest-triangle-area) |
 | [0888-fair-candy-swap](https://github.com/Sanyak17/Data-Structures-And-Algorithms/tree/master/0888-fair-candy-swap) |
+| [0908-smallest-range-i](https://github.com/Sanyak17/Data-Structures-And-Algorithms/tree/master/0908-smallest-range-i) |
 | [1002-find-common-characters](https://github.com/Sanyak17/Data-Structures-And-Algorithms/tree/master/1002-find-common-characters) |
 | [1232-check-if-it-is-a-straight-line](https://github.com/Sanyak17/Data-Structures-And-Algorithms/tree/master/1232-check-if-it-is-a-straight-line) |
 | [1235-maximum-profit-in-job-scheduling](https://github.com/Sanyak17/Data-Structures-And-Algorithms/tree/master/1235-maximum-profit-in-job-scheduling) |
@@ -209,6 +210,7 @@ These are my LeetCode solutions, auto-pushed daily as I solve problems.
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Sanyak17/Data-Structures-And-Algorithms/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0509-fibonacci-number](https://github.com/Sanyak17/Data-Structures-And-Algorithms/tree/master/0509-fibonacci-number) |
 | [0812-largest-triangle-area](https://github.com/Sanyak17/Data-Structures-And-Algorithms/tree/master/0812-largest-triangle-area) |
+| [0908-smallest-range-i](https://github.com/Sanyak17/Data-Structures-And-Algorithms/tree/master/0908-smallest-range-i) |
 | [1025-divisor-game](https://github.com/Sanyak17/Data-Structures-And-Algorithms/tree/master/1025-divisor-game) |
 | [1137-n-th-tribonacci-number](https://github.com/Sanyak17/Data-Structures-And-Algorithms/tree/master/1137-n-th-tribonacci-number) |
 | [1201-ugly-number-iii](https://github.com/Sanyak17/Data-Structures-And-Algorithms/tree/master/1201-ugly-number-iii) |
