@@ -344,10 +344,12 @@ These are my LeetCode solutions, auto-pushed daily as I solve problems.
 | ------- |
 | [0146-lru-cache](https://github.com/Sanyak17/Data-Structures-And-Algorithms/tree/master/0146-lru-cache) |
 | [0901-online-stock-span](https://github.com/Sanyak17/Data-Structures-And-Algorithms/tree/master/0901-online-stock-span) |
+| [0933-number-of-recent-calls](https://github.com/Sanyak17/Data-Structures-And-Algorithms/tree/master/0933-number-of-recent-calls) |
 ## Data Stream
 |  |
 | ------- |
 | [0901-online-stock-span](https://github.com/Sanyak17/Data-Structures-And-Algorithms/tree/master/0901-online-stock-span) |
+| [0933-number-of-recent-calls](https://github.com/Sanyak17/Data-Structures-And-Algorithms/tree/master/0933-number-of-recent-calls) |
 ## Linked List
 |  |
 | ------- |
@@ -422,6 +424,7 @@ These are my LeetCode solutions, auto-pushed daily as I solve problems.
 ## Queue
 |  |
 | ------- |
+| [0933-number-of-recent-calls](https://github.com/Sanyak17/Data-Structures-And-Algorithms/tree/master/0933-number-of-recent-calls) |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/Sanyak17/Data-Structures-And-Algorithms/tree/master/1700-number-of-students-unable-to-eat-lunch) |
 ## Longest Increasing Subsequence
 |  |
