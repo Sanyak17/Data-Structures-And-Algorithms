@@ -28,6 +28,7 @@ These are my LeetCode solutions, auto-pushed daily as I solve problems.
 | [0300-longest-increasing-subsequence](https://github.com/Sanyak17/Data-Structures-And-Algorithms/tree/master/0300-longest-increasing-subsequence) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Sanyak17/Data-Structures-And-Algorithms/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0463-island-perimeter](https://github.com/Sanyak17/Data-Structures-And-Algorithms/tree/master/0463-island-perimeter) |
+| [0486-predict-the-winner](https://github.com/Sanyak17/Data-Structures-And-Algorithms/tree/master/0486-predict-the-winner) |
 | [0493-reverse-pairs](https://github.com/Sanyak17/Data-Structures-And-Algorithms/tree/master/0493-reverse-pairs) |
 | [0494-target-sum](https://github.com/Sanyak17/Data-Structures-And-Algorithms/tree/master/0494-target-sum) |
 | [0496-next-greater-element-i](https://github.com/Sanyak17/Data-Structures-And-Algorithms/tree/master/0496-next-greater-element-i) |
@@ -78,6 +79,7 @@ These are my LeetCode solutions, auto-pushed daily as I solve problems.
 | [0198-house-robber](https://github.com/Sanyak17/Data-Structures-And-Algorithms/tree/master/0198-house-robber) |
 | [0300-longest-increasing-subsequence](https://github.com/Sanyak17/Data-Structures-And-Algorithms/tree/master/0300-longest-increasing-subsequence) |
 | [0392-is-subsequence](https://github.com/Sanyak17/Data-Structures-And-Algorithms/tree/master/0392-is-subsequence) |
+| [0486-predict-the-winner](https://github.com/Sanyak17/Data-Structures-And-Algorithms/tree/master/0486-predict-the-winner) |
 | [0494-target-sum](https://github.com/Sanyak17/Data-Structures-And-Algorithms/tree/master/0494-target-sum) |
 | [0509-fibonacci-number](https://github.com/Sanyak17/Data-Structures-And-Algorithms/tree/master/0509-fibonacci-number) |
 | [0678-valid-parenthesis-string](https://github.com/Sanyak17/Data-Structures-And-Algorithms/tree/master/0678-valid-parenthesis-string) |
@@ -208,6 +210,7 @@ These are my LeetCode solutions, auto-pushed daily as I solve problems.
 | [0202-happy-number](https://github.com/Sanyak17/Data-Structures-And-Algorithms/tree/master/0202-happy-number) |
 | [0441-arranging-coins](https://github.com/Sanyak17/Data-Structures-And-Algorithms/tree/master/0441-arranging-coins) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Sanyak17/Data-Structures-And-Algorithms/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
+| [0486-predict-the-winner](https://github.com/Sanyak17/Data-Structures-And-Algorithms/tree/master/0486-predict-the-winner) |
 | [0509-fibonacci-number](https://github.com/Sanyak17/Data-Structures-And-Algorithms/tree/master/0509-fibonacci-number) |
 | [0812-largest-triangle-area](https://github.com/Sanyak17/Data-Structures-And-Algorithms/tree/master/0812-largest-triangle-area) |
 | [0908-smallest-range-i](https://github.com/Sanyak17/Data-Structures-And-Algorithms/tree/master/0908-smallest-range-i) |
@@ -247,6 +250,7 @@ These are my LeetCode solutions, auto-pushed daily as I solve problems.
 ## Recursion
 |  |
 | ------- |
+| [0486-predict-the-winner](https://github.com/Sanyak17/Data-Structures-And-Algorithms/tree/master/0486-predict-the-winner) |
 | [0509-fibonacci-number](https://github.com/Sanyak17/Data-Structures-And-Algorithms/tree/master/0509-fibonacci-number) |
 | [3483-unique-3-digit-even-numbers](https://github.com/Sanyak17/Data-Structures-And-Algorithms/tree/master/3483-unique-3-digit-even-numbers) |
 ## Matrix
@@ -446,6 +450,7 @@ These are my LeetCode solutions, auto-pushed daily as I solve problems.
 ## Game Theory
 |  |
 | ------- |
+| [0486-predict-the-winner](https://github.com/Sanyak17/Data-Structures-And-Algorithms/tree/master/0486-predict-the-winner) |
 | [1025-divisor-game](https://github.com/Sanyak17/Data-Structures-And-Algorithms/tree/master/1025-divisor-game) |
 ## Impartial Game
 |  |
@@ -471,4 +476,12 @@ These are my LeetCode solutions, auto-pushed daily as I solve problems.
 |  |
 | ------- |
 | [1201-ugly-number-iii](https://github.com/Sanyak17/Data-Structures-And-Algorithms/tree/master/1201-ugly-number-iii) |
+## Minimax
+|  |
+| ------- |
+| [0486-predict-the-winner](https://github.com/Sanyak17/Data-Structures-And-Algorithms/tree/master/0486-predict-the-winner) |
+## Zero-Sum Game
+|  |
+| ------- |
+| [0486-predict-the-winner](https://github.com/Sanyak17/Data-Structures-And-Algorithms/tree/master/0486-predict-the-winner) |
 <!---LeetCode Topics End-->
