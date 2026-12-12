@@ -332,6 +332,7 @@ These are my LeetCode solutions, auto-pushed daily as I solve problems.
 ## Database
 |  |
 | ------- |
+| [0595-big-countries](https://github.com/Sanyak17/Data-Structures-And-Algorithms/tree/master/0595-big-countries) |
 | [0596-classes-with-at-least-5-students](https://github.com/Sanyak17/Data-Structures-And-Algorithms/tree/master/0596-classes-with-at-least-5-students) |
 | [0619-biggest-single-number](https://github.com/Sanyak17/Data-Structures-And-Algorithms/tree/master/0619-biggest-single-number) |
 | [1581-customer-who-visited-but-did-not-make-any-transactions](https://github.com/Sanyak17/Data-Structures-And-Algorithms/tree/master/1581-customer-who-visited-but-did-not-make-any-transactions) |
