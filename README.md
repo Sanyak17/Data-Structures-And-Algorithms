@@ -26,6 +26,7 @@ These are my LeetCode solutions, auto-pushed daily as I solve problems.
 | [0200-number-of-islands](https://github.com/Sanyak17/Data-Structures-And-Algorithms/tree/master/0200-number-of-islands) |
 | [0283-move-zeroes](https://github.com/Sanyak17/Data-Structures-And-Algorithms/tree/master/0283-move-zeroes) |
 | [0300-longest-increasing-subsequence](https://github.com/Sanyak17/Data-Structures-And-Algorithms/tree/master/0300-longest-increasing-subsequence) |
+| [0303-range-sum-query-immutable](https://github.com/Sanyak17/Data-Structures-And-Algorithms/tree/master/0303-range-sum-query-immutable) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Sanyak17/Data-Structures-And-Algorithms/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0463-island-perimeter](https://github.com/Sanyak17/Data-Structures-And-Algorithms/tree/master/0463-island-perimeter) |
 | [0486-predict-the-winner](https://github.com/Sanyak17/Data-Structures-And-Algorithms/tree/master/0486-predict-the-winner) |
@@ -317,6 +318,7 @@ These are my LeetCode solutions, auto-pushed daily as I solve problems.
 ## Prefix Sum
 |  |
 | ------- |
+| [0303-range-sum-query-immutable](https://github.com/Sanyak17/Data-Structures-And-Algorithms/tree/master/0303-range-sum-query-immutable) |
 | [0560-subarray-sum-equals-k](https://github.com/Sanyak17/Data-Structures-And-Algorithms/tree/master/0560-subarray-sum-equals-k) |
 | [3903-smallest-stable-index-i](https://github.com/Sanyak17/Data-Structures-And-Algorithms/tree/master/3903-smallest-stable-index-i) |
 | [3904-smallest-stable-index-ii](https://github.com/Sanyak17/Data-Structures-And-Algorithms/tree/master/3904-smallest-stable-index-ii) |
@@ -350,6 +352,7 @@ These are my LeetCode solutions, auto-pushed daily as I solve problems.
 |  |
 | ------- |
 | [0146-lru-cache](https://github.com/Sanyak17/Data-Structures-And-Algorithms/tree/master/0146-lru-cache) |
+| [0303-range-sum-query-immutable](https://github.com/Sanyak17/Data-Structures-And-Algorithms/tree/master/0303-range-sum-query-immutable) |
 | [0901-online-stock-span](https://github.com/Sanyak17/Data-Structures-And-Algorithms/tree/master/0901-online-stock-span) |
 | [0933-number-of-recent-calls](https://github.com/Sanyak17/Data-Structures-And-Algorithms/tree/master/0933-number-of-recent-calls) |
 ## Data Stream
