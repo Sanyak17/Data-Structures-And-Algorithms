@@ -91,6 +91,7 @@ These are my LeetCode solutions, auto-pushed daily as I solve problems.
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/Sanyak17/Data-Structures-And-Algorithms/tree/master/0022-generate-parentheses) |
+| [0052-n-queens-ii](https://github.com/Sanyak17/Data-Structures-And-Algorithms/tree/master/0052-n-queens-ii) |
 | [0079-word-search](https://github.com/Sanyak17/Data-Structures-And-Algorithms/tree/master/0079-word-search) |
 | [0494-target-sum](https://github.com/Sanyak17/Data-Structures-And-Algorithms/tree/master/0494-target-sum) |
 ## Stack
@@ -490,4 +491,8 @@ These are my LeetCode solutions, auto-pushed daily as I solve problems.
 |  |
 | ------- |
 | [0486-predict-the-winner](https://github.com/Sanyak17/Data-Structures-And-Algorithms/tree/master/0486-predict-the-winner) |
+## Algorithm X
+|  |
+| ------- |
+| [0052-n-queens-ii](https://github.com/Sanyak17/Data-Structures-And-Algorithms/tree/master/0052-n-queens-ii) |
 <!---LeetCode Topics End-->
