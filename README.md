@@ -102,6 +102,7 @@ These are my LeetCode solutions, auto-pushed daily as I solve problems.
 | [0042-trapping-rain-water](https://github.com/Sanyak17/Data-Structures-And-Algorithms/tree/master/0042-trapping-rain-water) |
 | [0084-largest-rectangle-in-histogram](https://github.com/Sanyak17/Data-Structures-And-Algorithms/tree/master/0084-largest-rectangle-in-histogram) |
 | [0085-maximal-rectangle](https://github.com/Sanyak17/Data-Structures-And-Algorithms/tree/master/0085-maximal-rectangle) |
+| [0143-reorder-list](https://github.com/Sanyak17/Data-Structures-And-Algorithms/tree/master/0143-reorder-list) |
 | [0144-binary-tree-preorder-traversal](https://github.com/Sanyak17/Data-Structures-And-Algorithms/tree/master/0144-binary-tree-preorder-traversal) |
 | [0496-next-greater-element-i](https://github.com/Sanyak17/Data-Structures-And-Algorithms/tree/master/0496-next-greater-element-i) |
 | [0678-valid-parenthesis-string](https://github.com/Sanyak17/Data-Structures-And-Algorithms/tree/master/0678-valid-parenthesis-string) |
@@ -142,6 +143,7 @@ These are my LeetCode solutions, auto-pushed daily as I solve problems.
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/Sanyak17/Data-Structures-And-Algorithms/tree/master/0042-trapping-rain-water) |
+| [0143-reorder-list](https://github.com/Sanyak17/Data-Structures-And-Algorithms/tree/master/0143-reorder-list) |
 | [0151-reverse-words-in-a-string](https://github.com/Sanyak17/Data-Structures-And-Algorithms/tree/master/0151-reverse-words-in-a-string) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Sanyak17/Data-Structures-And-Algorithms/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0189-rotate-array](https://github.com/Sanyak17/Data-Structures-And-Algorithms/tree/master/0189-rotate-array) |
@@ -253,6 +255,7 @@ These are my LeetCode solutions, auto-pushed daily as I solve problems.
 ## Recursion
 |  |
 | ------- |
+| [0143-reorder-list](https://github.com/Sanyak17/Data-Structures-And-Algorithms/tree/master/0143-reorder-list) |
 | [0486-predict-the-winner](https://github.com/Sanyak17/Data-Structures-And-Algorithms/tree/master/0486-predict-the-winner) |
 | [0509-fibonacci-number](https://github.com/Sanyak17/Data-Structures-And-Algorithms/tree/master/0509-fibonacci-number) |
 | [3483-unique-3-digit-even-numbers](https://github.com/Sanyak17/Data-Structures-And-Algorithms/tree/master/3483-unique-3-digit-even-numbers) |
@@ -364,6 +367,7 @@ These are my LeetCode solutions, auto-pushed daily as I solve problems.
 ## Linked List
 |  |
 | ------- |
+| [0143-reorder-list](https://github.com/Sanyak17/Data-Structures-And-Algorithms/tree/master/0143-reorder-list) |
 | [0146-lru-cache](https://github.com/Sanyak17/Data-Structures-And-Algorithms/tree/master/0146-lru-cache) |
 ## Doubly-Linked List
 |  |
