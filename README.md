@@ -131,6 +131,7 @@ These are my LeetCode solutions, auto-pushed daily as I solve problems.
 | [0463-island-perimeter](https://github.com/Sanyak17/Data-Structures-And-Algorithms/tree/master/0463-island-perimeter) |
 | [0563-binary-tree-tilt](https://github.com/Sanyak17/Data-Structures-And-Algorithms/tree/master/0563-binary-tree-tilt) |
 | [0572-subtree-of-another-tree](https://github.com/Sanyak17/Data-Structures-And-Algorithms/tree/master/0572-subtree-of-another-tree) |
+| [0672-bulb-switcher-ii](https://github.com/Sanyak17/Data-Structures-And-Algorithms/tree/master/0672-bulb-switcher-ii) |
 | [0695-max-area-of-island](https://github.com/Sanyak17/Data-Structures-And-Algorithms/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/Sanyak17/Data-Structures-And-Algorithms/tree/master/0733-flood-fill) |
 | [1254-number-of-closed-islands](https://github.com/Sanyak17/Data-Structures-And-Algorithms/tree/master/1254-number-of-closed-islands) |
@@ -225,6 +226,7 @@ These are my LeetCode solutions, auto-pushed daily as I solve problems.
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Sanyak17/Data-Structures-And-Algorithms/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0486-predict-the-winner](https://github.com/Sanyak17/Data-Structures-And-Algorithms/tree/master/0486-predict-the-winner) |
 | [0509-fibonacci-number](https://github.com/Sanyak17/Data-Structures-And-Algorithms/tree/master/0509-fibonacci-number) |
+| [0672-bulb-switcher-ii](https://github.com/Sanyak17/Data-Structures-And-Algorithms/tree/master/0672-bulb-switcher-ii) |
 | [0812-largest-triangle-area](https://github.com/Sanyak17/Data-Structures-And-Algorithms/tree/master/0812-largest-triangle-area) |
 | [0908-smallest-range-i](https://github.com/Sanyak17/Data-Structures-And-Algorithms/tree/master/0908-smallest-range-i) |
 | [1025-divisor-game](https://github.com/Sanyak17/Data-Structures-And-Algorithms/tree/master/1025-divisor-game) |
@@ -329,6 +331,7 @@ These are my LeetCode solutions, auto-pushed daily as I solve problems.
 | ------- |
 | [0136-single-number](https://github.com/Sanyak17/Data-Structures-And-Algorithms/tree/master/0136-single-number) |
 | [0190-reverse-bits](https://github.com/Sanyak17/Data-Structures-And-Algorithms/tree/master/0190-reverse-bits) |
+| [0672-bulb-switcher-ii](https://github.com/Sanyak17/Data-Structures-And-Algorithms/tree/master/0672-bulb-switcher-ii) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -403,6 +406,7 @@ These are my LeetCode solutions, auto-pushed daily as I solve problems.
 | [0112-path-sum](https://github.com/Sanyak17/Data-Structures-And-Algorithms/tree/master/0112-path-sum) |
 | [0200-number-of-islands](https://github.com/Sanyak17/Data-Structures-And-Algorithms/tree/master/0200-number-of-islands) |
 | [0463-island-perimeter](https://github.com/Sanyak17/Data-Structures-And-Algorithms/tree/master/0463-island-perimeter) |
+| [0672-bulb-switcher-ii](https://github.com/Sanyak17/Data-Structures-And-Algorithms/tree/master/0672-bulb-switcher-ii) |
 | [0695-max-area-of-island](https://github.com/Sanyak17/Data-Structures-And-Algorithms/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/Sanyak17/Data-Structures-And-Algorithms/tree/master/0733-flood-fill) |
 | [1254-number-of-closed-islands](https://github.com/Sanyak17/Data-Structures-And-Algorithms/tree/master/1254-number-of-closed-islands) |
