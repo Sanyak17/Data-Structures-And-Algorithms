@@ -64,6 +64,7 @@ These are my LeetCode solutions, auto-pushed daily as I solve problems.
 | [3718-smallest-missing-multiple-of-k](https://github.com/Sanyak17/Data-Structures-And-Algorithms/tree/master/3718-smallest-missing-multiple-of-k) |
 | [3731-find-missing-elements](https://github.com/Sanyak17/Data-Structures-And-Algorithms/tree/master/3731-find-missing-elements) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/Sanyak17/Data-Structures-And-Algorithms/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
+| [3842-toggle-light-bulbs](https://github.com/Sanyak17/Data-Structures-And-Algorithms/tree/master/3842-toggle-light-bulbs) |
 | [3875-construct-uniform-parity-array-i](https://github.com/Sanyak17/Data-Structures-And-Algorithms/tree/master/3875-construct-uniform-parity-array-i) |
 | [3903-smallest-stable-index-i](https://github.com/Sanyak17/Data-Structures-And-Algorithms/tree/master/3903-smallest-stable-index-i) |
 | [3904-smallest-stable-index-ii](https://github.com/Sanyak17/Data-Structures-And-Algorithms/tree/master/3904-smallest-stable-index-ii) |
@@ -205,6 +206,7 @@ These are my LeetCode solutions, auto-pushed daily as I solve problems.
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Sanyak17/Data-Structures-And-Algorithms/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/Sanyak17/Data-Structures-And-Algorithms/tree/master/3718-smallest-missing-multiple-of-k) |
 | [3731-find-missing-elements](https://github.com/Sanyak17/Data-Structures-And-Algorithms/tree/master/3731-find-missing-elements) |
+| [3842-toggle-light-bulbs](https://github.com/Sanyak17/Data-Structures-And-Algorithms/tree/master/3842-toggle-light-bulbs) |
 ## Sorting
 |  |
 | ------- |
@@ -216,6 +218,7 @@ These are my LeetCode solutions, auto-pushed daily as I solve problems.
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/Sanyak17/Data-Structures-And-Algorithms/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Sanyak17/Data-Structures-And-Algorithms/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3731-find-missing-elements](https://github.com/Sanyak17/Data-Structures-And-Algorithms/tree/master/3731-find-missing-elements) |
+| [3842-toggle-light-bulbs](https://github.com/Sanyak17/Data-Structures-And-Algorithms/tree/master/3842-toggle-light-bulbs) |
 ## Math
 |  |
 | ------- |
@@ -318,6 +321,7 @@ These are my LeetCode solutions, auto-pushed daily as I solve problems.
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/Sanyak17/Data-Structures-And-Algorithms/tree/master/3069-distribute-elements-into-two-arrays-i) |
 | [3360-stone-removal-game](https://github.com/Sanyak17/Data-Structures-And-Algorithms/tree/master/3360-stone-removal-game) |
 | [3498-reverse-degree-of-a-string](https://github.com/Sanyak17/Data-Structures-And-Algorithms/tree/master/3498-reverse-degree-of-a-string) |
+| [3842-toggle-light-bulbs](https://github.com/Sanyak17/Data-Structures-And-Algorithms/tree/master/3842-toggle-light-bulbs) |
 ## Divide and Conquer
 |  |
 | ------- |
