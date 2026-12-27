@@ -186,6 +186,7 @@ These are my LeetCode solutions, auto-pushed daily as I solve problems.
 | [3498-reverse-degree-of-a-string](https://github.com/Sanyak17/Data-Structures-And-Algorithms/tree/master/3498-reverse-degree-of-a-string) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Sanyak17/Data-Structures-And-Algorithms/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Sanyak17/Data-Structures-And-Algorithms/tree/master/3884-first-matching-character-from-both-ends) |
+| [3894-traffic-signal-color](https://github.com/Sanyak17/Data-Structures-And-Algorithms/tree/master/3894-traffic-signal-color) |
 | [4021-minimum-operations-to-make-a-rotated-palindrome-i](https://github.com/Sanyak17/Data-Structures-And-Algorithms/tree/master/4021-minimum-operations-to-make-a-rotated-palindrome-i) |
 ## Hash Table
 |  |
@@ -248,6 +249,7 @@ These are my LeetCode solutions, auto-pushed daily as I solve problems.
 | [3870-count-commas-in-range](https://github.com/Sanyak17/Data-Structures-And-Algorithms/tree/master/3870-count-commas-in-range) |
 | [3871-count-commas-in-range-ii](https://github.com/Sanyak17/Data-Structures-And-Algorithms/tree/master/3871-count-commas-in-range-ii) |
 | [3875-construct-uniform-parity-array-i](https://github.com/Sanyak17/Data-Structures-And-Algorithms/tree/master/3875-construct-uniform-parity-array-i) |
+| [3894-traffic-signal-color](https://github.com/Sanyak17/Data-Structures-And-Algorithms/tree/master/3894-traffic-signal-color) |
 | [4021-minimum-operations-to-make-a-rotated-palindrome-i](https://github.com/Sanyak17/Data-Structures-And-Algorithms/tree/master/4021-minimum-operations-to-make-a-rotated-palindrome-i) |
 ## Enumeration
 |  |
@@ -322,6 +324,7 @@ These are my LeetCode solutions, auto-pushed daily as I solve problems.
 | [3360-stone-removal-game](https://github.com/Sanyak17/Data-Structures-And-Algorithms/tree/master/3360-stone-removal-game) |
 | [3498-reverse-degree-of-a-string](https://github.com/Sanyak17/Data-Structures-And-Algorithms/tree/master/3498-reverse-degree-of-a-string) |
 | [3842-toggle-light-bulbs](https://github.com/Sanyak17/Data-Structures-And-Algorithms/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/Sanyak17/Data-Structures-And-Algorithms/tree/master/3894-traffic-signal-color) |
 ## Divide and Conquer
 |  |
 | ------- |
