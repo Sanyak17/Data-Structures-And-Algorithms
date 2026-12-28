@@ -79,6 +79,7 @@ These are my LeetCode solutions, auto-pushed daily as I solve problems.
 | [0085-maximal-rectangle](https://github.com/Sanyak17/Data-Structures-And-Algorithms/tree/master/0085-maximal-rectangle) |
 | [0087-scramble-string](https://github.com/Sanyak17/Data-Structures-And-Algorithms/tree/master/0087-scramble-string) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Sanyak17/Data-Structures-And-Algorithms/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [0124-binary-tree-maximum-path-sum](https://github.com/Sanyak17/Data-Structures-And-Algorithms/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0198-house-robber](https://github.com/Sanyak17/Data-Structures-And-Algorithms/tree/master/0198-house-robber) |
 | [0300-longest-increasing-subsequence](https://github.com/Sanyak17/Data-Structures-And-Algorithms/tree/master/0300-longest-increasing-subsequence) |
 | [0392-is-subsequence](https://github.com/Sanyak17/Data-Structures-And-Algorithms/tree/master/0392-is-subsequence) |
@@ -118,6 +119,7 @@ These are my LeetCode solutions, auto-pushed daily as I solve problems.
 |  |
 | ------- |
 | [0112-path-sum](https://github.com/Sanyak17/Data-Structures-And-Algorithms/tree/master/0112-path-sum) |
+| [0124-binary-tree-maximum-path-sum](https://github.com/Sanyak17/Data-Structures-And-Algorithms/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0144-binary-tree-preorder-traversal](https://github.com/Sanyak17/Data-Structures-And-Algorithms/tree/master/0144-binary-tree-preorder-traversal) |
 | [0563-binary-tree-tilt](https://github.com/Sanyak17/Data-Structures-And-Algorithms/tree/master/0563-binary-tree-tilt) |
 | [0572-subtree-of-another-tree](https://github.com/Sanyak17/Data-Structures-And-Algorithms/tree/master/0572-subtree-of-another-tree) |
@@ -127,6 +129,7 @@ These are my LeetCode solutions, auto-pushed daily as I solve problems.
 | ------- |
 | [0079-word-search](https://github.com/Sanyak17/Data-Structures-And-Algorithms/tree/master/0079-word-search) |
 | [0112-path-sum](https://github.com/Sanyak17/Data-Structures-And-Algorithms/tree/master/0112-path-sum) |
+| [0124-binary-tree-maximum-path-sum](https://github.com/Sanyak17/Data-Structures-And-Algorithms/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0144-binary-tree-preorder-traversal](https://github.com/Sanyak17/Data-Structures-And-Algorithms/tree/master/0144-binary-tree-preorder-traversal) |
 | [0200-number-of-islands](https://github.com/Sanyak17/Data-Structures-And-Algorithms/tree/master/0200-number-of-islands) |
 | [0463-island-perimeter](https://github.com/Sanyak17/Data-Structures-And-Algorithms/tree/master/0463-island-perimeter) |
@@ -141,6 +144,7 @@ These are my LeetCode solutions, auto-pushed daily as I solve problems.
 |  |
 | ------- |
 | [0112-path-sum](https://github.com/Sanyak17/Data-Structures-And-Algorithms/tree/master/0112-path-sum) |
+| [0124-binary-tree-maximum-path-sum](https://github.com/Sanyak17/Data-Structures-And-Algorithms/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0144-binary-tree-preorder-traversal](https://github.com/Sanyak17/Data-Structures-And-Algorithms/tree/master/0144-binary-tree-preorder-traversal) |
 | [0563-binary-tree-tilt](https://github.com/Sanyak17/Data-Structures-And-Algorithms/tree/master/0563-binary-tree-tilt) |
 | [0572-subtree-of-another-tree](https://github.com/Sanyak17/Data-Structures-And-Algorithms/tree/master/0572-subtree-of-another-tree) |
@@ -445,6 +449,7 @@ These are my LeetCode solutions, auto-pushed daily as I solve problems.
 ## DP on Trees
 |  |
 | ------- |
+| [0124-binary-tree-maximum-path-sum](https://github.com/Sanyak17/Data-Structures-And-Algorithms/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0563-binary-tree-tilt](https://github.com/Sanyak17/Data-Structures-And-Algorithms/tree/master/0563-binary-tree-tilt) |
 ## Merge Sort
 |  |
