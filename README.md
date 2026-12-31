@@ -534,4 +534,8 @@ These are my LeetCode solutions, auto-pushed daily as I solve problems.
 |  |
 | ------- |
 | [0572-subtree-of-another-tree](https://github.com/Sanyak17/Data-Structures-And-Algorithms/tree/master/0572-subtree-of-another-tree) |
+## Graph Theory
+|  |
+| ------- |
+| [1791-find-center-of-star-graph](https://github.com/Sanyak17/Data-Structures-And-Algorithms/tree/master/1791-find-center-of-star-graph) |
 <!---LeetCode Topics End-->
