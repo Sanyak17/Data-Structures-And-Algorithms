@@ -298,6 +298,7 @@ These are my LeetCode solutions, auto-pushed daily as I solve problems.
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/Sanyak17/Data-Structures-And-Algorithms/tree/master/0004-median-of-two-sorted-arrays) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Sanyak17/Data-Structures-And-Algorithms/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0278-first-bad-version](https://github.com/Sanyak17/Data-Structures-And-Algorithms/tree/master/0278-first-bad-version) |
 | [0300-longest-increasing-subsequence](https://github.com/Sanyak17/Data-Structures-And-Algorithms/tree/master/0300-longest-increasing-subsequence) |
 | [0441-arranging-coins](https://github.com/Sanyak17/Data-Structures-And-Algorithms/tree/master/0441-arranging-coins) |
 | [0493-reverse-pairs](https://github.com/Sanyak17/Data-Structures-And-Algorithms/tree/master/0493-reverse-pairs) |
@@ -538,4 +539,8 @@ These are my LeetCode solutions, auto-pushed daily as I solve problems.
 |  |
 | ------- |
 | [1791-find-center-of-star-graph](https://github.com/Sanyak17/Data-Structures-And-Algorithms/tree/master/1791-find-center-of-star-graph) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/Sanyak17/Data-Structures-And-Algorithms/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
